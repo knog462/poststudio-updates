@@ -1,6 +1,6 @@
 {
-    "version":  "1.6.0",
+    "version":  "1.6.1",
     "zip":  "https://github.com/knog462/poststudio-updates/raw/main/PostStudio.zip",
-    "notes":  "Publicacao agora igual a INSSIST (envio, campos e tentativas). A estrela tambem salva a musica na sua conta do Instagram.",
+    "notes":  "Agendamento corrigido: com menos de 30 minutos, ou se o Instagram recusar, o PostStudio publica no horario (deixe o Chrome aberto).",
     "date":  "2026-12-16"
 }
