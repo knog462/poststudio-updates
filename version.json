@@ -1,6 +1,6 @@
 {
-    "version":  "1.5.0",
+    "version":  "1.5.1",
     "zip":  "https://github.com/knog462/poststudio-updates/raw/main/PostStudio.zip",
-    "notes":  "Atualizacoes automaticas: aviso de versao nova e correcoes do Instagram sem reinstalar.",
+    "notes":  "Corrige erro ao publicar reels (1357004).",
     "date":  "2026-12-16"
 }
