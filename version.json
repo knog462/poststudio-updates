@@ -1,6 +1,6 @@
 {
-    "version":  "1.6.1",
+    "version":  "1.6.2",
     "zip":  "https://github.com/knog462/poststudio-updates/raw/main/PostStudio.zip",
-    "notes":  "Agendamento corrigido: com menos de 30 minutos, ou se o Instagram recusar, o PostStudio publica no horario (deixe o Chrome aberto).",
+    "notes":  "Agendamento: confere no Instagram se ficou agendado; se nao ficou, o PostStudio guarda o post e publica no horario (deixe o Chrome aberto).",
     "date":  "2026-12-16"
 }
