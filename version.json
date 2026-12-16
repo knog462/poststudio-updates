@@ -1,6 +1,6 @@
 {
-    "version":  "1.6.2",
+    "version":  "1.6.3",
     "zip":  "https://github.com/knog462/poststudio-updates/raw/main/PostStudio.zip",
-    "notes":  "Agendamento: confere no Instagram se ficou agendado; se nao ficou, o PostStudio guarda o post e publica no horario (deixe o Chrome aberto).",
+    "notes":  "Contas sem agendamento do Instagram: o PostStudio avisa o motivo e publica no horario (deixe o navegador aberto).",
     "date":  "2026-12-16"
 }
