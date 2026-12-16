@@ -1,6 +1,6 @@
 {
-    "version":  "1.5.1",
+    "version":  "1.5.2",
     "zip":  "https://github.com/knog462/poststudio-updates/raw/main/PostStudio.zip",
-    "notes":  "Corrige erro ao publicar reels (1357004).",
+    "notes":  "Reels: o post era publicado mas aparecia como erro. Corrigido.",
     "date":  "2026-12-16"
 }
