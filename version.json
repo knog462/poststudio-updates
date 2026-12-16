@@ -1,6 +1,6 @@
 {
-    "version":  "1.5.2",
+    "version":  "1.6.0",
     "zip":  "https://github.com/knog462/poststudio-updates/raw/main/PostStudio.zip",
-    "notes":  "Reels: o post era publicado mas aparecia como erro. Corrigido.",
+    "notes":  "Publicacao agora igual a INSSIST (envio, campos e tentativas). A estrela tambem salva a musica na sua conta do Instagram.",
     "date":  "2026-12-16"
 }
