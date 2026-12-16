@@ -1,0 +1,12 @@
+{
+  "configVersion": 1,
+  "graphql": {
+    "search": { "docId": "27152225807728809", "name": "IGDComposerRichContentMusicSearchQuery" },
+    "playlist": { "docId": "26579160175071841", "name": "IGDComposerRichContentMusicQuery" },
+    "playlistNext": { "docId": "27812422605032626", "name": "playlistMusicRefetchQuery" },
+    "scheduledList": { "docId": "28886777017638780", "name": "PolarisScheduledContentCalendarQuery" }
+  },
+  "playlists": { "trending": "top_trends", "foryou": "2282005535164995" },
+  "appId": "936619743392459",
+  "asbdId": "359341"
+}
