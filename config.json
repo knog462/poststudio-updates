@@ -1,5 +1,5 @@
 {
-  "configVersion": 1,
+  "configVersion": 2,
   "graphql": {
     "search": { "docId": "27152225807728809", "name": "IGDComposerRichContentMusicSearchQuery" },
     "playlist": { "docId": "26579160175071841", "name": "IGDComposerRichContentMusicQuery" },
@@ -8,5 +8,22 @@
   },
   "playlists": { "trending": "top_trends", "foryou": "2282005535164995" },
   "appId": "936619743392459",
-  "asbdId": "359341"
+  "asbdId": "359341",
+  "publish": {
+    "photo": "/api/v1/media/configure/",
+    "reel": "/api/v1/media/configure_to_clips/",
+    "carousel": "/api/v1/media/configure_sidecar/",
+    "story": "/api/v1/media/configure_to_story/"
+  },
+  "endpoints": {
+    "mediaInfo": "/api/v1/media/{pk}/info/",
+    "mediaDelete": "/api/v1/media/{id}/delete/"
+  },
+  "markers": {
+    "transcoding": ["Transcode not finished", "\"statusCode\":202"],
+    "error": ["\"errorDescription\":"],
+    "fatal": ["\"error_type\":\"NO_RETRY\""],
+    "success": ["\"media\":", "\"status\":\"COMPLETED\"", "\"status\":\"PENDING"]
+  },
+  "scheduling": { "nativeMinMin": 30, "nativeMaxDays": 29, "blockHours": 6 }
 }
